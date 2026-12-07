@@ -2,6 +2,10 @@
 
 # Laravel Go Brevo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-brevo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-brevo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brevo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-brevo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-brevo?style=flat-square)](LICENSE.md)
+
 Brevo (Sendinblue) API v3 client for [Laravel for Go](https://go.laravel.com): account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS.
 
 Go port of [jeffersongoncalves/laravel-brevo](https://github.com/jeffersongoncalves/laravel-brevo). A refused call is a `*brevo.APIError` (the body's `message`, the status and the whole body); a missing required argument is a `*brevo.ArgumentError` and sends nothing.
